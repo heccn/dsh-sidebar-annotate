@@ -83,3 +83,13 @@ dsh-sidebar-annotate
 ## License
 
 MIT
+
+## 从源码安装（市场渠道）
+
+本仓库声明了 `dsh.bundle`，可以直接从源码安装：
+
+```sh
+dsh plugin add github:heccn/dsh-sidebar-annotate
+```
+
+或在 **Plugins → Add plugin** 里填仓库地址。安装后在右侧栏打开任意图片预览，头部即出现「改图」。
