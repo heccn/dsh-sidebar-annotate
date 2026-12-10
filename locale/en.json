@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Image annotate",
+    "description": "Box the spots to change on a sidebar image preview, describe each one, and send a coordinate-precise instruction to the agent.",
+    "detail": "docs/DETAIL.md"
+  }
+}

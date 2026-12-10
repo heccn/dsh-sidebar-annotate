@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "图片标注改图",
+    "description": "在侧边栏图片预览上框出要改的位置，写清每处改法，一键把带坐标的指令发给 AI。",
+    "detail": "docs/DETAIL.md"
+  }
+}
