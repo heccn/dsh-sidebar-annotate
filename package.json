@@ -49,5 +49,13 @@
     "prompt"
   ],
   "license": "MIT",
-  "author": ""
+  "author": "heccn",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/heccn/dsh-sidebar-annotate.git"
+  },
+  "homepage": "https://github.com/heccn/dsh-sidebar-annotate#readme",
+  "bugs": {
+    "url": "https://github.com/heccn/dsh-sidebar-annotate/issues"
+  }
 }

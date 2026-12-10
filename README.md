@@ -49,7 +49,7 @@ Plugins → Add plugin → 本地目录（指向 clone 下来的目录）
 或者命令行：
 
 ```sh
-git clone https://github.com/<你的用户名>/dsh-sidebar-annotate.git
+git clone https://github.com/heccn/dsh-sidebar-annotate.git
 ```
 
 然后在 DSH 的 Plugins 面板里添加该目录。
